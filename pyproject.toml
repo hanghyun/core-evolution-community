@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "core-evolution-community"
+version = "0.1.0a1"
+license = {file = "LICENSE"}
+description = "Scoped, evidence-based memory retrieval for local AI assistants"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["core_evolution_community*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
